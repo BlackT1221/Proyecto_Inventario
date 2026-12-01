@@ -15,6 +15,7 @@ from models.factura import Factura
 from models.mecanico import Mecanico
 from models.repuesto import Repuesto
 from models.orden_repuesto import OrdenRepuesto
+from models.usuario import Usuario
 
 # this is the Alembic Config object, which provides
 # access to the values within the .ini file in use.
